@@ -1,0 +1,452 @@
+        /* // Small devices (landscape phones, 576px and up) */
+        @media (min-width: 576px) { 
+            
+        }
+
+        /* // Medium devices (tablets, 768px and up) */
+        @media (min-width: 768px) { 
+            .sidebar{
+                width: 8%;
+                display: block;
+            }
+            
+            .sidebar-header .text-header{
+                display: none;
+            }
+            .sidebar-nav .text-item{
+                display: none;
+            }
+            .item{
+            margin-right: 5px;
+            }
+            .nav-ul ul li i{
+                margin-right: 5px;
+            }
+            .nav-ul ul li span{
+                display: none;
+            }
+            .sidebar-actions .sidebar-actions-title{
+                display: none;
+            }
+            .action-button{
+                margin-left: 3px;   
+            }
+            .action-button p{
+                display: none;
+            }
+        .navbare{
+                margin-right: 10%;
+            }
+            .navbare .container{
+                display: flex;
+                flex-direction: row;
+                flex-direction: row-reverse;
+                justify-content: space-between; 
+                align-items: center; 
+                position: relative;
+            }
+            .status-section{
+                width: 48%;
+            }
+            .user-section{
+                width: 48%;
+                display: flex;
+            }
+            .header-actions{
+                width: 30%;
+            }
+            .notification-icon span{
+                position: absolute;
+                top: 0;
+                font-size: 12px;
+                background-color: #FB2C36;
+                color: #fff;
+                width: 20px;
+                height: 20px;
+                padding-left: 7px;
+                padding-top: 3px;
+                border-radius: 50%;
+                -webkit-border-radius: 50%;
+                -moz-border-radius: 50%;
+                -ms-border-radius: 50%;
+                -o-border-radius: 50%;
+}
+            .search-icon{
+                padding:8px;
+                height: 38px;
+                border: 1px solid rgba(128, 128, 128, 0.647);
+                border-radius: 10px;
+                -webkit-border-radius: 10px;
+                -moz-border-radius: 10px;
+                -ms-border-radius: 10px;
+                -o-border-radius: 10px;
+                transition: background-color 0.4s;
+                -webkit-transition: background-color 0.4s;
+                -moz-transition: background-color 0.4s;
+                -ms-transition: background-color 0.4s;
+                -o-transition: background-color 0.4s;
+            }
+            .user{
+                width:40%;
+                display: flex;
+                padding: 5px;
+            }
+            .user-info{
+                display: block;
+                margin-left: 15px;
+            }
+            .user-image{
+                width: 25%;
+            }
+        .header-actions{
+            margin-left: 11%;
+        }
+        .brand-logo i{
+            margin-top: 8px;
+        }
+        .brand-text{
+            margin-top: px;
+        }
+        .onlien{
+            width: 9% ;
+            margin-right: 22%;
+            margin-top: -25%;
+            align-items: -50px;
+            position: absolute;
+            right: -15px;
+            bottom: 25px;
+        }
+        .all-card{
+            display: flex;
+            flex-direction: row;
+        }
+        .data-component{
+            margin-right: 9%;
+        }
+        .table-info{
+            margin-right: 9%;
+        }
+        .bills-section{
+            margin-right: 17%;
+        }
+        .account-summary{
+            margin-right: 5%;
+        }
+        .activities-panel{
+            margin-right: 14%;
+            width: 87%;
+        }
+        .budget-dashboard{
+            margin-right: 14%;
+        }
+        .income-expense-analysis{
+            margin-right: 5%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        body { 
+            
+            display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+  grid-template-rows:auto auto auto;
+  gap: 10px 20px;
+  grid-auto-flow: row;
+  grid-template-areas:
+        "navbare navbare navbare navbare navbare navbare navbare navbare navbare navbare navbare navbare sidebar sidebar"
+    "navbare navbare navbare navbare navbare navbare navbare navbare navbare navbare navbare navbare sidebar sidebar"
+    "data-component data-component data-component data-component data-component data-component data-component data-component data-component data-component data-component data-component sidebar sidebar"
+    "data-component data-component data-component data-component data-component data-component data-component data-component data-component data-component data-component data-component sidebar sidebar"
+    "data-component data-component data-component data-component data-component data-component data-component data-component data-component data-component data-component data-component sidebar sidebar"
+    "activities-panel activities-panel activities-panel activities-panel activities-panel table-info table-info table-info table-info table-info table-info table-info sidebar sidebar"
+    "activities-panel activities-panel activities-panel activities-panel activities-panel table-info table-info table-info table-info table-info table-info table-info sidebar sidebar"
+    "activities-panel activities-panel activities-panel activities-panel activities-panel table-info table-info table-info table-info table-info table-info table-info sidebar sidebar"
+    "activities-panel activities-panel activities-panel activities-panel activities-panel table-info table-info table-info table-info table-info table-info table-info sidebar sidebar"
+    "activities-panel activities-panel activities-panel activities-panel activities-panel table-info table-info table-info table-info table-info table-info table-info sidebar sidebar"
+    "activities-panel activities-panel activities-panel activities-panel activities-panel table-info table-info table-info table-info table-info table-info table-info sidebar sidebar"
+    "bills-section bills-section bills-section bills-section bills-section table-info table-info table-info table-info table-info table-info table-info sidebar sidebar"
+    "bills-section bills-section bills-section bills-section bills-section table-info table-info table-info table-info table-info table-info table-info sidebar sidebar"
+    "bills-section bills-section bills-section bills-section bills-section table-info table-info table-info table-info table-info table-info table-info sidebar sidebar"
+    "bills-section bills-section bills-section bills-section bills-section table-info table-info table-info table-info table-info table-info table-info sidebar sidebar"
+    "bills-section bills-section bills-section bills-section bills-section table-info table-info table-info table-info table-info table-info table-info sidebar sidebar"
+    "bills-section bills-section bills-section bills-section bills-section table-info table-info table-info table-info table-info table-info table-info sidebar sidebar"
+    "bills-section bills-section bills-section bills-section bills-section table-info table-info table-info table-info table-info table-info table-info sidebar sidebar"
+    "budget-dashboard budget-dashboard budget-dashboard budget-dashboard income-expense-analysis income-expense-analysis income-expense-analysis income-expense-analysis Payment Payment Payment Payment sidebar sidebar"
+    "budget-dashboard budget-dashboard budget-dashboard budget-dashboard income-expense-analysis income-expense-analysis income-expense-analysis income-expense-analysis Payment Payment Payment Payment sidebar sidebar"
+    "budget-dashboard budget-dashboard budget-dashboard budget-dashboard income-expense-analysis income-expense-analysis income-expense-analysis income-expense-analysis Payment Payment Payment Payment sidebar sidebar"
+    "budget-dashboard budget-dashboard budget-dashboard budget-dashboard income-expense-analysis income-expense-analysis income-expense-analysis income-expense-analysis Payment Payment Payment Payment sidebar sidebar"
+    "budget-dashboard budget-dashboard budget-dashboard budget-dashboard income-expense-analysis income-expense-analysis income-expense-analysis income-expense-analysis Payment Payment Payment Payment sidebar sidebar"
+    "budget-dashboard budget-dashboard budget-dashboard budget-dashboard income-expense-analysis income-expense-analysis income-expense-analysis income-expense-analysis Payment Payment Payment Payment sidebar sidebar"
+    "budget-dashboard budget-dashboard budget-dashboard budget-dashboard account-summary account-summary account-summary account-summary Payment Payment Payment Payment sidebar sidebar"
+    "budget-dashboard budget-dashboard budget-dashboard budget-dashboard account-summary account-summary account-summary account-summary Payment Payment Payment Payment sidebar sidebar"
+    "budget-dashboard budget-dashboard budget-dashboard budget-dashboard account-summary account-summary account-summary account-summary Payment Payment Payment Payment sidebar sidebar"
+    "budget-dashboard budget-dashboard budget-dashboard budget-dashboard account-summary account-summary account-summary account-summary Payment Payment Payment Payment sidebar sidebar"
+    "budget-dashboard budget-dashboard budget-dashboard budget-dashboard account-summary account-summary account-summary account-summary Payment Payment Payment Payment sidebar sidebar"
+    "budget-dashboard budget-dashboard budget-dashboard budget-dashboard account-summary account-summary account-summary account-summary Payment Payment Payment Payment sidebar sidebar"; 
+
+}
+
+.navbare { grid-area: navbare; }
+
+.data-component { grid-area: data-component; }
+
+.table-info { grid-area: table-info; }
+
+.sidebar { grid-area: sidebar; }
+
+.Payment { grid-area: Payment; }
+
+.budget-dashboard { grid-area: budget-dashboard; }
+
+.account-summary { grid-area: account-summary; }
+
+.bills-section { grid-area: bills-section; }
+
+.income-expense-analysis { grid-area: income-expense-analysis; }
+
+.activities-panel { grid-area: activities-panel; }
+
+
+.navbare { grid-area: navbare; }
+
+.data-component { grid-area: data-component; }
+
+.activities-panel { grid-area: income-expense-analysis; }
+
+.income-expense-analysis { grid-area: activities-panel; }
+
+.table-info { grid-area: table-info; }
+
+.bills-section { grid-area: bills-section; }
+
+.account-summary { grid-area: account-summary; }
+
+.sidebar { grid-area: sidebar; }
+
+.Payment { grid-area: Payment; }
+
+.budget-dashboard { grid-area: budget-dashboard; }
+
+
+.navbare { grid-area: navbare; }
+
+.data-component { grid-area: data-component; }
+
+.activities-panel { grid-area: activities-panel; }
+
+.income-expense-analysis { grid-area: income-expense-analysis; }
+
+.table-info { grid-area: table-info; }
+
+.bills-section { grid-area: bills-section; }
+
+.account-summary { grid-area: account-summary; }
+
+.sidebar { grid-area: sidebar; }
+
+.budget-dashboard { grid-area: budget-dashboard; }
+
+.Payment { grid-area: Payment; }
+
+.transactions-table {
+        overflow: hidden;
+    width: 100%;
+}
+
+}
+        /* // Large devices (desktops, 992px and up) */
+        @media (min-width: 992px) { 
+
+        .sidebar{
+                width: 16%;
+            }
+
+        .sidebar-header .text-header{
+                display: block;
+            }
+            .sidebar-nav .text-item{
+                display: block;
+            }
+        .nav-ul ul li span{
+                display: block;
+            }
+        .sidebar-actions .sidebar-actions-title{
+                display: block;
+            }
+        .action-button p{
+                display: block;
+            }
+            .nav-ul ul li i{
+                margin-right: 0;
+            }
+        .item{
+            width: 200px;
+            
+        }
+        .navbare{
+                margin-left: -10%;
+            }
+            .user{
+            width: 30%;
+        }
+        .user-image{
+            margin-top: 3px;
+        }
+        .user-info{
+            margin-left: 8px;
+        }
+        .header-actions{
+            margin-left: 5%;
+        }
+        .brand-logo i{
+            margin-top: 10px;
+        }
+        .brand-text{
+            margin-bottom: 10px;
+        }
+        .onlien{
+            width: 9% ;
+            margin-right: 22%;
+            margin-top: -25%;
+            align-items: -50px;
+            position: absolute;
+            right: -100px;
+            bottom: 20px;
+        }
+    }
+    .transactions-table {
+        overflow: hidden;
+    width: 100%;
+}
+    body{  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;
+  grid-template-rows:auto;
+  gap: 0px 0px;
+  grid-auto-flow: row;
+  grid-template-areas:
+    ". . . . . . . . . . . . . ."
+    "navbare navbare navbare navbare navbare navbare navbare navbare navbare navbare navbare navbare sidebar sidebar"
+    "navbare navbare navbare navbare navbare navbare navbare navbare navbare navbare navbare navbare sidebar sidebar"
+    "data-component data-component data-component data-component data-component data-component data-component data-component data-component data-component data-component data-component sidebar sidebar"
+    "data-component data-component data-component data-component data-component data-component data-component data-component data-component data-component data-component data-component sidebar sidebar"
+    "data-component data-component data-component data-component data-component data-component data-component data-component data-component data-component data-component data-component sidebar sidebar"
+    "activities-panel activities-panel activities-panel activities-panel activities-panel table-info table-info table-info table-info table-info table-info table-info sidebar sidebar"
+    "activities-panel activities-panel activities-panel activities-panel activities-panel table-info table-info table-info table-info table-info table-info table-info sidebar sidebar"
+    "activities-panel activities-panel activities-panel activities-panel activities-panel table-info table-info table-info table-info table-info table-info table-info sidebar sidebar"
+    "activities-panel activities-panel activities-panel activities-panel activities-panel table-info table-info table-info table-info table-info table-info table-info sidebar sidebar"
+    "activities-panel activities-panel activities-panel activities-panel activities-panel table-info table-info table-info table-info table-info table-info table-info sidebar sidebar"
+    "activities-panel activities-panel activities-panel activities-panel activities-panel table-info table-info table-info table-info table-info table-info table-info sidebar sidebar"
+    "bills-section bills-section bills-section bills-section bills-section table-info table-info table-info table-info table-info table-info table-info sidebar sidebar"
+    "bills-section bills-section bills-section bills-section bills-section table-info table-info table-info table-info table-info table-info table-info sidebar sidebar"
+    "bills-section bills-section bills-section bills-section bills-section table-info table-info table-info table-info table-info table-info table-info sidebar sidebar"
+    "bills-section bills-section bills-section bills-section bills-section table-info table-info table-info table-info table-info table-info table-info sidebar sidebar"
+    "bills-section bills-section bills-section bills-section bills-section table-info table-info table-info table-info table-info table-info table-info sidebar sidebar"
+    "bills-section bills-section bills-section bills-section bills-section table-info table-info table-info table-info table-info table-info table-info sidebar sidebar"
+    "bills-section bills-section bills-section bills-section bills-section table-info table-info table-info table-info table-info table-info table-info sidebar sidebar"
+    "budget-dashboard budget-dashboard budget-dashboard budget-dashboard income-expense-analysis income-expense-analysis income-expense-analysis income-expense-analysis Payment Payment Payment Payment sidebar sidebar"
+    "budget-dashboard budget-dashboard budget-dashboard budget-dashboard income-expense-analysis income-expense-analysis income-expense-analysis income-expense-analysis Payment Payment Payment Payment sidebar sidebar"
+    "budget-dashboard budget-dashboard budget-dashboard budget-dashboard income-expense-analysis income-expense-analysis income-expense-analysis income-expense-analysis Payment Payment Payment Payment sidebar sidebar"
+    "budget-dashboard budget-dashboard budget-dashboard budget-dashboard income-expense-analysis income-expense-analysis income-expense-analysis income-expense-analysis Payment Payment Payment Payment sidebar sidebar"
+    "budget-dashboard budget-dashboard budget-dashboard budget-dashboard income-expense-analysis income-expense-analysis income-expense-analysis income-expense-analysis Payment Payment Payment Payment sidebar sidebar"
+    "budget-dashboard budget-dashboard budget-dashboard budget-dashboard income-expense-analysis income-expense-analysis income-expense-analysis income-expense-analysis Payment Payment Payment Payment sidebar sidebar"
+    "budget-dashboard budget-dashboard budget-dashboard budget-dashboard account-summary account-summary account-summary account-summary Payment Payment Payment Payment sidebar sidebar"
+    "budget-dashboard budget-dashboard budget-dashboard budget-dashboard account-summary account-summary account-summary account-summary Payment Payment Payment Payment sidebar sidebar"
+    "budget-dashboard budget-dashboard budget-dashboard budget-dashboard account-summary account-summary account-summary account-summary Payment Payment Payment Payment sidebar sidebar"
+    "budget-dashboard budget-dashboard budget-dashboard budget-dashboard account-summary account-summary account-summary account-summary Payment Payment Payment Payment sidebar sidebar"
+    "budget-dashboard budget-dashboard budget-dashboard budget-dashboard account-summary account-summary account-summary account-summary Payment Payment Payment Payment sidebar sidebar"
+    "budget-dashboard budget-dashboard budget-dashboard budget-dashboard account-summary account-summary account-summary account-summary Payment Payment Payment Payment sidebar sidebar";
+}
+
+.sidebar { grid-area: sidebar; }
+
+.navbare { grid-area: navbare; }
+
+.data-component { grid-area: data-component; }
+
+.Payment { grid-area: Payment; }
+
+.budget-dashboard { grid-area: budget-dashboard; }
+
+.income-expense-analysis { grid-area: income-expense-analysis; }
+
+.account-summary { grid-area: account-summary; }
+
+.table-info { grid-area: table-info; }
+
+.bills-section { grid-area: bills-section; }
+
+.activities-panel { grid-area: activities-panel; }
+
+.navbare{
+    margin-right: 28%;
+}
+.all-card{
+    /* background-color: red; */
+    margin-left: -15%;
+    margin-right: 13%;
+}
+.card-1,.card-2,.card-3{
+    width: 33.333%;
+    padding: 10px;
+}
+.table-info{
+    margin-left: -20%;
+    margin-right: 22%; 
+    height: 800px;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+}
+.table-info table{
+    margin-bottom: 50%;
+    height: auto;
+}
+.table-header{
+    margin-block: 15px;
+}
+.table-info table tr{
+    margin-block: 10%;
+}
+.transactions-table table tr{
+    margin-block: 10px;
+}
+.activities-panel{
+    margin-right: 47%;
+    width: 80%;
+}
+.bills-section{
+    margin-right: 47%;
+    width: 80%;
+}
+.Payment{
+    margin-left: -25%;
+    margin-right: 35%;
+}
+.Payment-card{
+    margin-right: 8%;
+}
+.income-expense-analysis{
+    margin-left: -30%;
+    margin-right: 42%;
+    width: 90%;
+}
+.account-summary{
+    margin-left: -30%;
+    margin-right: 42%;
+    width: 90%;
+}
+.budget-dashboard{
+    margin-left: -25%;
+    margin-right: 58%;
+    width: 80%;
+}
+        /* // X-Large devices (large desktops, 1200px and up) */
+        @media (min-width: 1200px) { 
+
+        }
+
+        /* // XX-Large devices (larger desktops, 1400px and up) */
+        @media (min-width: 1400px) { 
+
+        }
+
